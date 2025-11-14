@@ -1,0 +1,38 @@
+:root {
+  --primary: #ff6f3c;
+  --primary-dark: #e65b2e;
+  --secondary: #0056b3;
+  --bg-light: #f8f9fa;
+  --text-dark: #333;
+}
+
+body {
+  background-color: var(--bg-light);
+  font-family: "Poppins", sans-serif;
+}
+
+.navbar {
+  background: linear-gradient(90deg, var(--primary), var(--secondary));
+}
+
+.btn-primary {
+  background: var(--primary) !important;
+  border-color: var(--primary-dark) !important;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.btn-primary:hover {
+  transform: scale(1.05);
+  background: var(--primary-dark) !important;
+}
+
+.card {
+  border-radius: 12px !important;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 8px 15px rgba(0,0,0,0.15);
+}
